@@ -1,0 +1,18 @@
+# Archivo de ejemplo para generar carpetas
+# Líneas que comienzan con # son ignoradas
+# Una carpeta por línea
+
+# Carpetas principales
+documentos
+imagenes
+videos
+descargas
+
+# Carpetas de proyecto
+proyecto1
+proyecto1/src
+proyecto1/build
+
+# Carpetas anidadas
+backup/2025/octubre
+backup/2025/noviembre
